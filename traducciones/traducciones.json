@@ -1,7 +1,7 @@
 {
   "format": 1,
   "schema_version": "3",
-  "generated_at": "2026-12-09T14:34:44Z",
+  "generated_at": "2026-12-09T18:01:41Z",
   "translations": [
     {
       "id": "KJV",
@@ -12,8 +12,8 @@
       "license_name": "Dominio público (fuera del Reino Unido)",
       "verse_count": 31102,
       "file": "KJV.db.gz",
-      "size": 1897866,
-      "sha256": "56d483ba8333421efebf2543eff2bcdc3a74878d174358e2a0ceb18e4a280fa2",
+      "size": 1897870,
+      "sha256": "2fb5bda44258dfd1ac9bad20e372dc8170a235639da758431a22be17d931c896",
       "db_size": 6164480
     },
     {
@@ -25,8 +25,8 @@
       "license_name": "Dominio público",
       "verse_count": 37624,
       "file": "WEB.db.gz",
-      "size": 2324796,
-      "sha256": "c60888b9e998b7fe51f2990f6e5b0c71576ffdd227a9b589e6ed5bd72b4f0ecf",
+      "size": 2324801,
+      "sha256": "7e206e0442d5a82b40884570886c5e5924834d03fe53c7d179fd8baaa4aa836a",
       "db_size": 7352320
     },
     {
@@ -38,8 +38,8 @@
       "license_name": "Dominio público",
       "verse_count": 31086,
       "file": "BSB.db.gz",
-      "size": 1962838,
-      "sha256": "cfbaa6c81dbb70eac6de88e66bae5261df78bc7d6022afc1430745cdbacce246",
+      "size": 1962834,
+      "sha256": "977c81971c6e63a2515f4f1274ee6780df0715dc2cd5d4337f498b821b559f4b",
       "db_size": 6098944
     },
     {
@@ -51,8 +51,8 @@
       "license_name": "Dominio público",
       "verse_count": 23213,
       "file": "WLC.db.gz",
-      "size": 1869630,
-      "sha256": "dafaa19652aa6f2093f10430ccb31bbb844264d2902b795367cbb208f587b46b",
+      "size": 1869627,
+      "sha256": "b517bc1fe49293c479dee47d0a5a91ef09fa1cc2cfffa281c08c5c3499a2e6c3",
       "db_size": 7065600
     },
     {
@@ -65,7 +65,7 @@
       "verse_count": 7955,
       "file": "TR.db.gz",
       "size": 593975,
-      "sha256": "b6c2d716e3160d236115666ea2994ec4e4aaf24a397cbe1a5c29511e666f5b49",
+      "sha256": "52e1587ae306e4324ae2a85ca393085a6036ffa6b0dabe7599f8e4ec9192ab81",
       "db_size": 2265088
     },
     {
@@ -78,7 +78,7 @@
       "verse_count": 35809,
       "file": "VULG.db.gz",
       "size": 2162278,
-      "sha256": "ce1a2cf637e20fe4ef1748ff58dc88413d847be51ff893fccda05f6bd54c9b51",
+      "sha256": "349084e6f58591fcd642f6ab93d7578ad0f36d1fdd472ba6fa9c70673e97ed02",
       "db_size": 6426624
     }
   ]
