@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "schema_version": "3",
+  "generated_at": "2026-12-09T14:34:44Z",
+  "translations": [
+    {
+      "id": "KJV",
+      "abbreviation": "KJV",
+      "name": "King James Version (1769)",
+      "language_code": "eng",
+      "description": "Authorized Version, texto de Blayney 1769.",
+      "license_name": "Dominio público (fuera del Reino Unido)",
+      "verse_count": 31102,
+      "file": "KJV.db.gz",
+      "size": 1897866,
+      "sha256": "56d483ba8333421efebf2543eff2bcdc3a74878d174358e2a0ceb18e4a280fa2",
+      "db_size": 6164480
+    },
+    {
+      "id": "WEB",
+      "abbreviation": "WEB",
+      "name": "World English Bible",
+      "language_code": "eng",
+      "description": "Traducción moderna en inglés, incluye deuterocanónicos.",
+      "license_name": "Dominio público",
+      "verse_count": 37624,
+      "file": "WEB.db.gz",
+      "size": 2324796,
+      "sha256": "c60888b9e998b7fe51f2990f6e5b0c71576ffdd227a9b589e6ed5bd72b4f0ecf",
+      "db_size": 7352320
+    },
+    {
+      "id": "BSB",
+      "abbreviation": "BSB",
+      "name": "Berean Standard Bible",
+      "language_code": "eng",
+      "description": "Traducción moderna en inglés, dedicada al dominio público en 2023.",
+      "license_name": "Dominio público",
+      "verse_count": 31086,
+      "file": "BSB.db.gz",
+      "size": 1962838,
+      "sha256": "cfbaa6c81dbb70eac6de88e66bae5261df78bc7d6022afc1430745cdbacce246",
+      "db_size": 6098944
+    },
+    {
+      "id": "WLC",
+      "abbreviation": "WLC",
+      "name": "Códice de Leningrado (Westminster Leningrad Codex)",
+      "language_code": "hbo",
+      "description": "Texto hebreo masorético del Antiguo Testamento (WLC, vía Open Scriptures Hebrew Bible).",
+      "license_name": "Dominio público",
+      "verse_count": 23213,
+      "file": "WLC.db.gz",
+      "size": 1869630,
+      "sha256": "dafaa19652aa6f2093f10430ccb31bbb844264d2902b795367cbb208f587b46b",
+      "db_size": 7065600
+    },
+    {
+      "id": "TR",
+      "abbreviation": "TR",
+      "name": "Textus Receptus (Nuevo Testamento griego)",
+      "language_code": "grc",
+      "description": "Texto griego del Nuevo Testamento (Scrivener 1894).",
+      "license_name": "Dominio público",
+      "verse_count": 7955,
+      "file": "TR.db.gz",
+      "size": 593975,
+      "sha256": "b6c2d716e3160d236115666ea2994ec4e4aaf24a397cbe1a5c29511e666f5b49",
+      "db_size": 2265088
+    },
+    {
+      "id": "VULG",
+      "abbreviation": "VULG",
+      "name": "Vulgata Clementina",
+      "language_code": "lat",
+      "description": "Biblia latina de Jerónimo, edición clementina.",
+      "license_name": "Dominio público",
+      "verse_count": 35809,
+      "file": "VULG.db.gz",
+      "size": 2162278,
+      "sha256": "ce1a2cf637e20fe4ef1748ff58dc88413d847be51ff893fccda05f6bd54c9b51",
+      "db_size": 6426624
+    }
+  ]
+}
