@@ -1,0 +1,137 @@
+{
+ "format": 1,
+ "sermons": [
+  {
+   "id": "2023-05-28-pastor-hno-jorge-guerra-trabajar-en-equipo",
+   "title": "Trabajar en equipo",
+   "preacher": "Pastor Hno Jorge Guerra",
+   "date": "2023-05-28",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-28-pastor-hno-jorge-guerra-trabajar-en-equipo.txt",
+   "size": 414,
+   "sha256": "65a80a30d2da0b47ea9baabdc8a92f40eef4556aace77291dd10f617bb99f932"
+  },
+  {
+   "id": "2023-05-27-hno-martin-garzon-huir-del-servicio-de-dios",
+   "title": "Huir del servicio de Dios",
+   "preacher": "Hno Martín Garzón",
+   "date": "2023-05-27",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-27-hno-martin-garzon-huir-del-servicio-de-dios.txt",
+   "size": 4043,
+   "sha256": "4ebe3ad0840b757e9058f0c8ed4d71e8c3a5d790a0d170fc63ab409a1a4c094f"
+  },
+  {
+   "id": "2023-05-25-pastora-hna-arellys-perez-corta-con-todo-lo-que-dana-tu-cor",
+   "title": "Corta con todo lo que daña tu corazón",
+   "preacher": "Pastora Hna Arellys Pérez",
+   "date": "2023-05-25",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-25-pastora-hna-arellys-perez-corta-con-todo-lo-que-dana-tu-cor.txt",
+   "size": 2356,
+   "sha256": "efe749081d5cac03b783c9fbe79065629dc44839a8a2002cc0e7286d9e6a4d83"
+  },
+  {
+   "id": "2023-05-23-hno-martin-garzon-la-liberacion",
+   "title": "La Liberación",
+   "preacher": "Hno Martín Garzón",
+   "date": "2023-05-23",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-23-hno-martin-garzon-la-liberacion.txt",
+   "size": 2517,
+   "sha256": "39c0651392bd60673334c2bb686c142bba6756560425d5b1f593adb37fc4987d"
+  },
+  {
+   "id": "2023-05-21-pastor-hno-jorge-guerra-la-duda",
+   "title": "La Duda",
+   "preacher": "Pastor Hno Jorge Guerra",
+   "date": "2023-05-21",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-21-pastor-hno-jorge-guerra-la-duda.txt",
+   "size": 3359,
+   "sha256": "69f6935c9d6dccc71ccc54f10687d24a78e4d3bd116bd19adf867272552f3fbc"
+  },
+  {
+   "id": "2023-05-20-hno-andres-benavides-amemonos-los-unos-a-los-otros",
+   "title": "Amémonos los unos a los otros",
+   "preacher": "Hno Andrés Benavides",
+   "date": "2023-05-20",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-20-hno-andres-benavides-amemonos-los-unos-a-los-otros.txt",
+   "size": 7116,
+   "sha256": "38fb7616e3fd8bf9cee308f28303dc9b1629e308f3b77e8fd55e51e5024a0787"
+  },
+  {
+   "id": "2023-05-16-pastor-hno-jorge-guerra-exhortacion-a-no-defraudar-a-dios",
+   "title": "Exhortación a no defraudar a Dios",
+   "preacher": "Pastor Hno Jorge Guerra",
+   "date": "2023-05-16",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-16-pastor-hno-jorge-guerra-exhortacion-a-no-defraudar-a-dios.txt",
+   "size": 878,
+   "sha256": "93f5ea9b111f1788dd0780dc9a9c2bce97ea1e9c89ccd411e6a15c102a53b630"
+  },
+  {
+   "id": "2023-05-14-pastor-hno-jorge-guerra-predica-del-dia-de-las-madres",
+   "title": "Prédica del día de las madres",
+   "preacher": "Pastor Hno Jorge Guerra",
+   "date": "2023-05-14",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-14-pastor-hno-jorge-guerra-predica-del-dia-de-las-madres.txt",
+   "size": 1781,
+   "sha256": "ccc3d1d05e5330e5bb1788e76c5c069b6649afe507c16e3986a9bdbb42c6701c"
+  },
+  {
+   "id": "2023-05-13-hno-leymar-perez-los-dos-tipos-de-gracia",
+   "title": "Los dos tipos de gracia",
+   "preacher": "Hno Leymar Pérez",
+   "date": "2023-05-13",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-13-hno-leymar-perez-los-dos-tipos-de-gracia.txt",
+   "size": 3558,
+   "sha256": "c18aefae45558aa93f6d05002bc6eb92a012c782d6327228cffd6014747eee27"
+  },
+  {
+   "id": "2023-05-11-pastor-hno-jorge-guerra-bendecire-a-jehova-en-todo-tiempo",
+   "title": "Bendeciré a Jehová en todo tiempo",
+   "preacher": "Pastor Hno Jorge Guerra",
+   "date": "2023-05-11",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-11-pastor-hno-jorge-guerra-bendecire-a-jehova-en-todo-tiempo.txt",
+   "size": 1087,
+   "sha256": "361db339c500add2f01262d69ef0eebeec781e9742205a53d0f73aa67420db63"
+  },
+  {
+   "id": "2023-05-09-hna-elvira-posada-confiando-y-anhelando-tener-intimidad-con",
+   "title": "Confiando y anhelando tener intimidad con Dios todos los días",
+   "preacher": "Hna Elvira Posada",
+   "date": "2023-05-09",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-09-hna-elvira-posada-confiando-y-anhelando-tener-intimidad-con.txt",
+   "size": 1107,
+   "sha256": "0f6a4300a42c01b6d55f7d7b70621c547886da4870875d65bd760ea5a43d4873"
+  },
+  {
+   "id": "2023-05-07-pastor-hno-jorge-guerra-viviendo-en-el-espiritu-para-una-nu",
+   "title": "Viviendo en el espíritu para una nueva vida",
+   "preacher": "Pastor Hno Jorge Guerra",
+   "date": "2023-05-07",
+   "source": "Notas personales, Centro Misionero Cristiano Sinaí",
+   "license": "Notas propias del recopilador; predicador indicado",
+   "file": "2023-05-07-pastor-hno-jorge-guerra-viviendo-en-el-espiritu-para-una-nu.txt",
+   "size": 909,
+   "sha256": "5c75947395a3182b10896e7efc4ac453e40cc813d4555432e9e1a07d5c48825a"
+  }
+ ]
+}
