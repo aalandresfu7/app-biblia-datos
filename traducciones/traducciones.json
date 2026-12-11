@@ -1,7 +1,7 @@
 {
   "format": 1,
   "schema_version": "3",
-  "generated_at": "2026-12-09T18:01:41Z",
+  "generated_at": "2026-12-11T13:18:20Z",
   "translations": [
     {
       "id": "KJV",
@@ -12,8 +12,8 @@
       "license_name": "Dominio público (fuera del Reino Unido)",
       "verse_count": 31102,
       "file": "KJV.db.gz",
-      "size": 1897870,
-      "sha256": "2fb5bda44258dfd1ac9bad20e372dc8170a235639da758431a22be17d931c896",
+      "size": 1897873,
+      "sha256": "c944b6af6a6f02729af2db1ce94cfbd1d55996824e641c6ef1c1c17e27f2d731",
       "db_size": 6164480
     },
     {
@@ -26,7 +26,7 @@
       "verse_count": 37624,
       "file": "WEB.db.gz",
       "size": 2324801,
-      "sha256": "7e206e0442d5a82b40884570886c5e5924834d03fe53c7d179fd8baaa4aa836a",
+      "sha256": "4ecdadcd0112750acfaf4765905384953333d05aca3a7d98762fe75e971ee2c5",
       "db_size": 7352320
     },
     {
@@ -39,7 +39,7 @@
       "verse_count": 31086,
       "file": "BSB.db.gz",
       "size": 1962834,
-      "sha256": "977c81971c6e63a2515f4f1274ee6780df0715dc2cd5d4337f498b821b559f4b",
+      "sha256": "dbe1f9521e7c5de218fce81b969a3e1562ce1a0431f5cae0c61cc90d211ff4b3",
       "db_size": 6098944
     },
     {
@@ -52,7 +52,7 @@
       "verse_count": 23213,
       "file": "WLC.db.gz",
       "size": 1869627,
-      "sha256": "b517bc1fe49293c479dee47d0a5a91ef09fa1cc2cfffa281c08c5c3499a2e6c3",
+      "sha256": "a34580144bf23df2b14ab1c4e2166dcb12753b9948f8497a19c2ef2fd2b4d386",
       "db_size": 7065600
     },
     {
@@ -65,7 +65,7 @@
       "verse_count": 7955,
       "file": "TR.db.gz",
       "size": 593975,
-      "sha256": "52e1587ae306e4324ae2a85ca393085a6036ffa6b0dabe7599f8e4ec9192ab81",
+      "sha256": "33b166b25ddbcbade66692f848fb90f3912d9842a7ee86558335ee898bd0bf25",
       "db_size": 2265088
     },
     {
@@ -77,8 +77,8 @@
       "license_name": "Dominio público",
       "verse_count": 35809,
       "file": "VULG.db.gz",
-      "size": 2162278,
-      "sha256": "349084e6f58591fcd642f6ab93d7578ad0f36d1fdd472ba6fa9c70673e97ed02",
+      "size": 2162272,
+      "sha256": "03845c684d8cd91f1f58f21b6950d7fed6a40e88759d393f5bcdfd5adfc95b5a",
       "db_size": 6426624
     }
   ]
